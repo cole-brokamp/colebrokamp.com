@@ -111,7 +111,7 @@ B.S., Biomedical Engineering, 2010
 ::: {custom-style="CV Publication"}
 
 {% for publication in cv_publications %}
-{{ publication.authors }}. {{ publication.title }}. *{{ publication.journal }}*{% if publication.citation %}. {{ publication.citation }}{% endif %}. {{ publication.year }}.
+{{ publication.authors }}. {{ publication.title }}. *{{ publication.journal }}*{% if publication.citation %}. {{ publication.citation }}{% endif %}. {{ publication.year }}. {% if publication.pmid %}PMID:&nbsp;{{ publication.pmid }}{% else %}No&nbsp;PMID{% endif %}
 {% endfor %}
 
 :::

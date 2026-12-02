@@ -1,3 +1,13 @@
+- title: "An Asthma Learning Health System (ALHS) to improve population asthma outcomes"
+  goals: "Co-design, refine, adn evaluate an integrated common operating picture for pediatric asthma that creates shared situational awareness across clinicians, community partners, and families."
+  status: Active
+  pi_name: Beck A, Seid M
+  source: NIH/NIMHD
+  ppp: Cincinnati Children's Hospital Medical Center
+  start_date: 09/1/26
+  end_date: 8/30/31
+  amount: "$3,995,381"
+
 - title: "Enhancing the Sustainability and Impact of Geomarker Assessment Tools for Research"
   goals: "Project Narrative This project aims to enhance DeGAUSS, a vital research tool that enables large-scale, privacy-preserving geocoding and geomarker assessment of health data. By improving its scalability, interoperability, and accessibility, we will make it easier for researchers to understand how environmental factors influence health outcomes. This work supports the NIH’s mission to leverage advanced data tools and technologies to improve public health."
   status: Active
@@ -8,17 +18,6 @@
   start_date: 8/15/25
   end_date: 8/14/27
   amount: "$481,500"
-
-- title: "Evaluating Racial and Ethnic Fairness in Cystic Fibrosis Precision Medicine Tools"
-  goals: "Modify an existing precision medicine algorithm designed to predict exacerbations by optimizing it for clinician-defined balance between accuracy and fairness."
-  status: Completed
-  number: "Processes and Method"
-  pi_name: Brokamp C
-  source: "Center for Clinical & Translational Science & Training"
-  ppp: Cincinnati Children's Hospital Medical Center
-  start_date: 5/1/24
-  end_date: 9/1/24
-  amount: "$5,000"
 
 - title: "HEAL: Genome-sociome informed risk (G-SIR)"
   goals: "Create a genome-sociome informed risk score for rapid decline in lung function by children with cystic fibrosis."
@@ -42,6 +41,17 @@
   end_date: 8/31/27
   amount: "$667,813"
 
+- title: "Evaluating Racial and Ethnic Fairness in Cystic Fibrosis Precision Medicine Tools"
+  goals: "Modify an existing precision medicine algorithm designed to predict exacerbations by optimizing it for clinician-defined balance between accuracy and fairness."
+  status: Completed
+  number: "Processes and Method"
+  pi_name: Brokamp C
+  source: "Center for Clinical & Translational Science & Training"
+  ppp: Cincinnati Children's Hospital Medical Center
+  start_date: 5/1/24
+  end_date: 9/1/24
+  amount: "$5,000"
+
 - title: "Updated Model Identifying Geographic Areas in Ohio for Blood Lead Testing"
   goals: "Update a predictive model to determine which children should be tested for potentially high blood lead during physician visits based on their residential location."
   status: Completed
@@ -52,16 +62,6 @@
   start_date: 4/01/23
   end_date: 6/30/23
   amount: "$65,000"
-
-- title: "Achieving Pediatric Health Equity by Responding to Identified Sociomedical risks with Effective Unified Purpose – Co-design and Evaluation of the RISEUP System"
-  goals: "Enhance and test an integrated medical-social monitoring and response system that meets the needs of our patients and community."
-  status: Active
-  pi_name: Beck A
-  source: AHRQ
-  ppp: Cincinnati Children's Hospital Medical Center
-  start_date: 11/1/21
-  end_date: 10/31/26
-  amount: "$1,995,559"
 
 - title: "A Framework for Automated and Reproducible Geomarker Curation and Computation at Scale"
   goals: "Create a framework for developing a standardized, free and open source library of reproducible and computable geomarkers that will enhance the efficiency and collaboration of biomedical researchers utilizing place-based data at scale."

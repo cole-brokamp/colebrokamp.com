@@ -291,6 +291,7 @@ impl SiteBuilder {
             journal: publication.journal.clone(),
             citation: present_owned(publication.citation.as_deref()),
             year: publication.year,
+            pmid: present_owned(publication.pmid.as_deref()),
             identifier_html: self.publication_identifier(publication),
         }
     }

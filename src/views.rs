@@ -7,6 +7,7 @@ pub(crate) struct PublicationView {
     pub(crate) journal: String,
     pub(crate) citation: Option<String>,
     pub(crate) year: i32,
+    pub(crate) pmid: Option<String>,
     pub(crate) identifier_html: Option<String>,
 }
 

@@ -36,6 +36,7 @@
   note: "In Press"
   year: 2026
   doi: "10.1016/j.bpsgos.2026.100831"
+  pmid: "42997796"
 
 - title: "Comparing Machine and Deep Learning Models for Pediatric Anxiety Classification using Structured EHRs and Area-based Measures of Health Data"
   author:
@@ -64,6 +65,7 @@
   pages: "e0324673"
   year: 2026
   doi: "10.1371/journal.pone.0324673"
+  pmid: "42118733"
 
 - title: "Differences in socio-demographic and environmental exposures at home vs. school in the ECHO cohort"
   author:
@@ -104,6 +106,7 @@
   pages: "661-685"
   year: 2026
   doi: "10.1016/j.pcl.2026.01.002"
+  pmid: "42203367"
 
 - title: "Association Between Chronic Ambient Fine Particulate Matter and Recurrence Risk in Sinonasal Inverted Papilloma"
   author:
@@ -123,6 +126,7 @@
   pages: "422-425"
   year: 2026
   doi: "10.1002/alr.70142"
+  pmid: "41840977"
 
 - title: "Precision risk assessment for pediatric hospitalization using address-level data in Cincinnati, Ohio"
   author:
@@ -139,6 +143,7 @@
   pages: "e75"
   year: 2026
   doi: "10.1017/cts.2026.10733"
+  pmid: "42038721"
 
 - title: "Evaluating Linkage Approaches for Address-Level Socioenvironmental Exposure Assessment"
   author:
@@ -166,6 +171,7 @@
   pages: "e77379"
   year: 2026
   doi: "10.2196/77379"
+  pmid: "42054647"
 
 - title: "Acute Exposure to Fine Ambient Particulate Matter and Pulmonary Exacerbations in Cystic Fibrosis: A Case-Crossover Study"
   author:
@@ -185,6 +191,7 @@
   pages: "100414"
   year: 2026
   doi: "10.1016/j.aeaoa.2026.100414"
+  pmid: "42051905"
 
 - title: "An Open-Source Application for Self-Service, Health Insurance and Portability Accountability Act-Compliant Geocoding"
   author:
@@ -206,6 +213,7 @@
   pages: "e17"
   year: 2026
   doi: "10.1017/cts.2025.10220"
+  pmid: "41657753"
 
 - title: "Formulating and Evaluating Time Series Algorithms to Forecast Daily Asthma Hospital Admissions"
   author:
@@ -225,6 +233,7 @@
   pages: "e185"
   year: 2025
   doi: "10.1017/cts.2025.10111"
+  pmid: "40979087"
 
 - title: "Racial and Socioeconomic Fairness of Area-Level Traffic-Related Air Pollution Measure Aggregation"
   author:
@@ -239,6 +248,7 @@
   note: "In Press"
   year: 2025
   doi: "10.1101/2025.09.26.25336652"
+  pmid: "41040738"
 
 - title: "Association Between Air Pollution, Neighborhood Opportunity, and Pediatric Intensive Care Unit Admissions in Acute Respiratory Illness"
   author:
@@ -252,6 +262,7 @@
   pages: "114662"
   year: 2025
   doi: "10.1016/j.jpeds.2025.114662"
+  pmid: "40398598"
 
 - title: "Outdoor Air Pollution and Psychiatric Symptoms in Adolescents: A Study of Peripheral Inflammatory Marker Associations"
   author:
@@ -273,6 +284,7 @@
   pages: "1588964"
   year: 2025
   doi: "10.3389/fpsyt.2025.1588964"
+  pmid: "40485934"
 
 - title: "Integrating Geospatial Data with Birth Cohorts to Explore Social Determinants of Health and Asthma"
   author:
@@ -288,6 +300,7 @@
   pages: "1720-1726"
   year: 2025
   doi: "10.1016/j.jaci.2025.04.001"
+  pmid: "40222616"
 
 - title: "Parcel-Level Housing Conditions and Pediatric Asthma Hospital Utilization"
   author:
@@ -307,6 +320,7 @@
   pages: "e2024069375"
   year: 2025
   doi: "10.1542/peds.2024-069375"
+  pmid: "40527517"
 
 - title: "Anemia in Young Children and the Association with Socioeconomic Deprivation Indices"
   author:
@@ -323,6 +337,7 @@
   pages: "e31663"
   year: 2025
   doi: "10.1002/pbc.31663"
+  pmid: "40102210"
 
 - title: "A joint model for (un)bounded longitudinal markers, competing risks, and recurrent events using patient registry data"
   author:
@@ -341,6 +356,7 @@
   pages: "e70057"
   year: 2025
   doi: "10.1002/sim.70057"
+  pmid: "40277342"
 
 - title: "Community Implementation and Evaluation of the Chicago Parent Program"
   author:
@@ -363,6 +379,7 @@
   pages: "e23176"
   year: 2025
   doi: "10.1002/jcop.23176"
+  pmid: "39810402"
 
 - title: "Incorporating Parcel-Based Housing Conditions to Increase the Precision of Identifying Children with Elevated Blood Lead"
   author:
@@ -376,6 +393,7 @@
   pages: "621-630"
   year: 2025
   doi: "10.1097/PHH.0000000000002109"
+  pmid: "39837309"
 
 - title: "Spike and Slab Regression for Nonstationary Gaussian Linear Mixed Effects Modeling of Rapid Disease Progression"
   author:
@@ -392,6 +410,7 @@
   pages: "e2884"
   year: 2024
   doi: "10.1002/env.2884"
+  pmid: "41800355"
 
 - title: "Increasing Temporal Sensitivity of Omics Association Studies with Epigenome-Wide Distributed Lag Models"
   author:
@@ -409,6 +428,7 @@
   pages: "1418-1425"
   year: 2024
   doi: "10.1093/aje/kwae375"
+  pmid: "39317692"
 
 - title: "Robust Identification of Environmental Exposures and Community Characteristics Predictive of Rapid Lung Disease Progression"
   author:
@@ -428,6 +448,7 @@
   pages: "175348"
   year: 2024
   doi: "10.1016/j.scitotenv.2024.175348"
+  pmid: "39117222"
 
 - title: "Particulate Matter Exposure and Default Mode Network Equilibrium During Early Adolescence"
   author:
@@ -445,6 +466,7 @@
   pages: "307-318"
   year: 2024
   doi: "10.1089/brain.2023.0072"
+  pmid: "38814823"
 
 - title: "The Role of Environmental Exposures on Survival After Non-Small Cell Lung Cancer Resection"
   author:
@@ -465,6 +487,7 @@
   pages: "618-623"
   year: 2024
   doi: "10.1016/j.atssr.2024.06.010"
+  pmid: "39790616"
 
 - title: "Racial Fairness of Individual- and Community-Level Proxies of Socioeconomic Status Among Birthing Parent–Child Dyads"
   author:
@@ -481,6 +504,7 @@
   pages: "2293-2298"
   year: 2024
   doi: "10.1007/s40615-024-02050-9"
+  pmid: "38918321"
 
 - title: "The Legacy of Redlining: Increasing Childhood Asthma Disparities through Neighborhood Poverty"
   author:
@@ -521,6 +545,7 @@
   pages: "1201-1209"
   year: 2024
   doi: "10.1164/rccm.202309-1702OC"
+  pmid: "38869320"
 
 - title: "Evaluating Precision Medicine Tools in Cystic Fibrosis for Racial and Ethnic Fairness"
   author:
@@ -536,6 +561,7 @@
   pages: "e94"
   year: 2024
   doi: "10.1017/cts.2024.532"
+  pmid: "39220818"
 
 - title: "The Test and Protect Program: A Data-Driven, Community-Engaged Approach to COVID-19 Testing Site Localization"
   author:
@@ -558,6 +584,7 @@
   pages: "61-64"
   year: 2024
   doi: "10.1097/PHH.0000000000001993"
+  pmid: "39321404"
 
 - title: "Development of a Multimodal Geomarker Pipeline to Assess the Impact of Social, Economic, and Environmental Factors on Pediatric Health Outcomes"
   author:
@@ -579,6 +606,7 @@
   pages: "1471-1478"
   year: 2024
   doi: "10.1093/jamia/ocae093"
+  pmid: "38733117"
 
 - title: "Early-life exposure to air pollution and childhood asthma cumulative incidence in the ECHO CREW consortium"
   author:
@@ -617,6 +645,7 @@
   pages: "e240535"
   year: 2024
   doi: "10.1001/jamanetworkopen.2024.0535"
+  pmid: "38416497"
 
 - title: "Social determinants of health predict health outcomes following pediatric allogeneic hematopoietic stem cell transplant"
   author:
@@ -635,6 +664,7 @@
   pages: "e30892"
   year: 2024
   doi: "10.1002/pbc.30892"
+  pmid: "38302730"
 
 - title: "Causal Mediation of Neighborhood-Level Pediatric Hospitalization Inequities"
   author:
@@ -655,6 +685,7 @@
   pages: "e2023064432"
   year: 2024
   doi: "10.1542/peds.2023-064432"
+  pmid: "38426267"
 
 - title: "Report-Back of Personal Air Sampling Results and Study Participants’ Perceived Knowledge, Attitudes, and Awareness of Air Pollution"
   author:
@@ -672,6 +703,7 @@
   pages: "117702"
   year: 2023
   doi: "10.1289/EHP13907"
+  pmid: "38019586"
 
 - title: "Social-environmental phenotypes of rapid cystic fibrosis lung disease progression in adolescents and young adults living in the United States"
   author:
@@ -696,6 +728,7 @@
   pages: "100449"
   year: 2023
   doi: "10.1016/j.envadv.2023.100449"
+  pmid: "38094913"
 
 - title: "Racial Disparities in Pediatric Inflammatory Bowel Disease Care: Differences in Outcomes and Health Service Utilization Between Black and White Children"
   author:
@@ -717,6 +750,7 @@
   pages: "113522"
   year: 2023
   doi: "10.1016/j.jpeds.2023.113522"
+  pmid: "37244575"
 
 - title: "Lung function and secondhand smoke exposure among children with cystic fibrosis: A Bayesian meta-analysis"
   author:
@@ -735,6 +769,7 @@
   pages: "694-701"
   year: 2023
   doi: "10.1016/j.jcf.2023.04.020"
+  pmid: "37142525"
 
 - title: "Air Pollution Exposure and Social Responsiveness in Childhood: The Cincinnati Combined Childhood Cohorts"
   author:
@@ -755,6 +790,7 @@
   pages: "114172"
   year: 2023
   doi: "10.1016/j.ijheh.2023.114172"
+  pmid: "37116232"
 
 - title: Participant Engagement to Develop Report-Back Materials for Personal Air Monitoring
   author:
@@ -771,6 +807,7 @@
   pages: "e76"
   year: 2023
   doi: "10.1017/cts.2023.30"
+  pmid: "37008611"
 
 - title: Built environment factors predictive of early rapid lung function decline in cystic fibrosis
   author:
@@ -798,6 +835,7 @@
   pages: "1501-1513"
   year: 2023
   doi: "10.1002/ppul.26352"
+  pmid: "36775890"
 
 - title: High Resolution and Spatiotemporal Place-Based Computable Exposures at Scale
   author:
@@ -834,6 +872,7 @@
   pages: "272-300"
   year: 2022
   doi: "10.1016/j.neuro.2022.10.011"
+  pmid: "36280190"
 
 - title: "Pediatric Anxiety and Daily Fine Particulate Matter: A Longitudinal Study"
   author:
@@ -853,6 +892,7 @@
   pages: "100077"
   year: 2022
   doi: "10.1016/j.psycom.2022.100077"
+  pmid: "36644031"
 
 - title: "Use Of Area-Based Socioeconomic Deprivation Indices: A Scoping Review And Qualitative Analysis"
   author:
@@ -871,6 +911,7 @@
   pages: "1804-1811"
   year: 2022
   doi: "10.1377/hlthaff.2022.00482"
+  pmid: "36469826"
 
 - title: Epigenome-Wide Association of Neonatal Methylation and Trimester-Specific Prenatal PM2.5 Exposure
   author:
@@ -888,6 +929,7 @@
   pages: "e227"
   year: 2022
   doi: "10.1097/EE9.0000000000000227"
+  pmid: "36249271"
 
 - title: Neighbourhood socio-economic environment predicts adiposity and obesity risk in children under two
   author:
@@ -909,6 +951,7 @@
   pages: "e12964"
   year: 2022
   doi: "10.1111/ijpo.12964"
+  pmid: "36350200"
 
 - title: "Racial Fairness in Precision Medicine: Pediatric Asthma Prediction Algorithms"
   author:
@@ -928,6 +971,7 @@
   pages: "239-242"
   year: 2022
   doi: "10.1177/08901171221121639"
+  pmid: "35973209"
 
 - title: Understanding Racial Disparities in Childhood Asthma Using Individual- and Neighborhood-Level Risk Factors
   author:
@@ -945,6 +989,7 @@
   pages: "1427-1436.e5"
   year: 2022
   doi: "10.1016/j.jaci.2022.07.024"
+  pmid: "35970309"
 
 - title: Children from Disadvantaged Neighborhoods Experience Disproportionate Injury from Interpersonal Violence
   author:
@@ -966,6 +1011,7 @@
   pages: "545-551"
   year: 2023
   doi: "10.1016/j.jpedsurg.2022.05.023"
+  pmid: "35787891"
 
 - title: Using Geomarkers and Sociodemographics to Inform Assessment of Caregiver Adversity and Resilience
   author:
@@ -985,6 +1031,7 @@
   pages: "689-695"
   year: 2022
   doi: "10.1542/hpeds.2021-006121"
+  pmid: "35909177"
 
 - title: "Mental and Physical Stress Responses to Personal Ultrafine Particle Exposure in Adolescents"
   author:
@@ -1001,6 +1048,7 @@
   pages: "7509"
   year: 2022
   doi: "10.3390/ijerph19127509"
+  pmid: "35742759"
 
 - title: "Childhood Asthma Incidence, Early and Persistent Wheeze, and Neighborhood Socioeconomic Factors in the ECHO/CREW Consortium"
   author:
@@ -1039,6 +1087,7 @@
   pages: "759"
   year: 2022
   doi: "10.1001/jamapediatrics.2022.1446"
+  pmid: "35604671"
 
 - title: Relationships Between Socioeconomic Deprivation and Pediatric Firearm-Related Injury at the Neighborhood Level
   author:
@@ -1061,6 +1110,7 @@
   pages: "283-290"
   year: 2022
   doi: "10.1097/TA.0000000000003679"
+  pmid: "35546249"
 
 - title: "Residential Greenness, Asthma, and Lung Function Among Children at High Risk of Allergic Sensitization: A Prospective Cohort Study"
   author:
@@ -1082,6 +1132,7 @@
   pages: "52"
   year: 2022
   doi: "10.1186/s12940-022-00864-w"
+  pmid: "35549707"
 
 - title: Clustering and Regression-Based Analysis of PM2.5 Sensitivity to Meteorology in Cincinnati, Ohio
   author:
@@ -1115,6 +1166,7 @@
   pages: "e2021052592"
   year: 2022
   doi: "10.1542/peds.2021-052592"
+  pmid: "35253047"
 
 - title: A High Resolution Spatiotemporal Fine Particulate Matter Exposure Assessment Model for the Contiguous United States
   author:
@@ -1140,6 +1192,7 @@
   pages: "1516-1524"
   year: 2022
   doi: "10.1513/AnnalsATS.202108-947OC"
+  pmid: "35315743"
 
 - title: "Understanding Pediatric Surgery Cancellation: Geospatial Analysis"
   author:
@@ -1158,6 +1211,7 @@
   pages: "e26231"
   year: 2021
   doi: "10.2196/26231"
+  pmid: "34505837"
 
 - title: Personal exposure to average weekly ultrafine particles, lung function, and respiratory symptoms in asthmatic and non-asthmatic adolescents
   author:
@@ -1172,6 +1226,7 @@
   pages: "106740"
   year: 2021
   doi: "10.1016/j.envint.2021.106740"
+  pmid: "34237487"
 
 - title: "A Geographic Perspective on Opioid Misuse: Substance Abuse Treatment Deserts in Southwestern Ohio"
   author:
@@ -1235,6 +1290,7 @@
   pages: "e020992"
   year: 2021
   doi: "10.1161/JAHA.120.020992"
+  pmid: "34348475"
 
 - title: Socioeconomic and racial disparities in diabetic ketoacidosis admissions in youth with type 1 diabetes
   author:
@@ -1255,6 +1311,7 @@
   pages: "517-523"
   year: 2021
   doi: "10.12788/jhm.3664"
+  pmid: "34424192"
 
 - title: Rapid cystic fibrosis lung-function decline and in-vitro CFTR modulation
   author:
@@ -1275,6 +1332,7 @@
   pages: "e69-e71"
   year: 2021
   doi: "10.1016/j.jcf.2021.04.001"
+  pmid: "33958278"
 
 - title: Voter Participation is Associated with Child Health Outcomes at the Population Level
   author:
@@ -1293,6 +1351,7 @@
   pages: "277-280"
   year: 2021
   doi: "10.1016/j.jpeds.2021.04.027"
+  pmid: "33894260"
 
 - title: Source-specific contributions of particulate matter to asthma-related pediatric emergency department utilization
   author:
@@ -1309,6 +1368,7 @@
   number: "12"
   year: 2021
   doi: "10.1007/s13755-021-00141-z"
+  pmid: "33786161"
 
 - title: Identifying Sensitive Windows of Airborne Lead Exposure Associated with Behavioral Outcomes at Age 12
   author:
@@ -1328,6 +1388,7 @@
   pages: "e144"
   year: 2021
   doi: "10.1097/EE9.0000000000000144"
+  pmid: "33870016"
 
 - title: Seasonality, mediation and comparison (SMAC) methods to identify influences on lung function decline
   author:
@@ -1349,6 +1410,7 @@
   pages: "101313"
   year: 2021
   doi: "10.1016/j.mex.2021.101313"
+  pmid: "34434833"
 
 - title: "Seasonal variation of lung function in cystic fibrosis: longitudinal modeling to compare a Midwest US cohort to international populations"
   author:
@@ -1370,6 +1432,7 @@
   pages: "145905"
   year: 2021
   doi: "10.1016/j.scitotenv.2021.145905"
+  pmid: "35125553"
 
 - title: A Distributed Geospatial Approach to Describe Community Characteristics for Multi-Site Studies
   author:
@@ -1403,6 +1466,7 @@
   pages: "e86, 1-8"
   year: 2021
   doi: "10.1017/cts.2021.7"
+  pmid: "34007469"
 
 - title: "Cystic Fibrosis Point of Personalized Detection (CFPOPD): An Interactive Web Application"
   author:
@@ -1426,6 +1490,7 @@
   pages: "e23530"
   year: 2020
   doi: "10.2196/23530"
+  pmid: "33325834"
 
 - title: Residential Surrounding Greenness and Self-Reported Symptoms of Anxiety and Depression in Adolescents
   author:
@@ -1443,6 +1508,7 @@
   pages: "110628"
   year: 2020
   doi: "10.1016/j.envres.2020.110628"
+  pmid: "33345894"
 
 - title: Proadrenomedullin Predicts Severe Disease in Children with Suspected Community-Acquired Pneumonia
   author:
@@ -1466,6 +1532,7 @@
   pages: "e524-e530"
   year: 2020
   doi: "10.1093/cid/ciaa1138"
+  pmid: "32761072"
 
 - title: Neighborhood Socioeconomic Deprivation, Racial Segregation, and Organ Donation Across 5 States
   author:
@@ -1482,6 +1549,7 @@
   pages: "1206-1214"
   year: 2021
   doi: "10.1111/ajt.16186"
+  pmid: "32654392"
 
 - title: Lessons and Tips for Designing a Machine Learning Study Using EHR Data
   author:
@@ -1497,6 +1565,7 @@
   pages: "e21"
   year: 2020
   doi: "10.1017/cts.2020.513"
+  pmid: "33948244"
 
 - title: Biomarkers and Disease Severity in Children with Community-Acquired Pneumonia
   author:
@@ -1519,6 +1588,7 @@
   pages: "e20193728"
   year: 2020
   doi: "10.1542/peds.2019-3728"
+  pmid: "32404432"
 
 - title: Influences of Environmental Exposures on Individuals Living with Cystic Fibrosis
   author:
@@ -1541,6 +1611,7 @@
   pages: "737-748"
   year: 2020
   doi: "10.1080/17476348.2020.1753507"
+  pmid: "32264725"
 
 - title: "Subclinical and Overt Newborn Opioid Exposure: Prevalence and First-Year Healthcare Utilization"
   author:
@@ -1556,6 +1627,7 @@
   pages: "52-58.e1"
   year: 2020
   doi: "10.1016/j.jpeds.2020.03.052"
+  pmid: "32423682"
 
 - title: Association Between Neighborhood-level Socioeconomic Deprivation and the Medication Level Variability Index for Children Following Liver Transplantation
   author:
@@ -1574,6 +1646,7 @@
   pages: "2346-2353"
   year: 2020
   doi: "10.1097/TP.0000000000003157"
+  pmid: "32032293"
 
 - title: "Effect of greenness on asthma in children: A systematic review"
   author:
@@ -1588,6 +1661,7 @@
   pages: "453-460"
   year: 2020
   doi: "10.1111/phn.12701"
+  pmid: "31899558"
 
 - title: Reported Prevalence of Maternal Hepatitis C Virus Infection in the United States
   author:
@@ -1605,6 +1679,7 @@
   pages: "387-395"
   year: 2020
   doi: "10.1097/AOG.0000000000003644"
+  pmid: "31923064"
 
 - title: Dynamic Predictive Probabilities to Monitor Rapid Cystic Fibrosis Disease Progression
   author:
@@ -1623,6 +1698,7 @@
   pages: "740-756"
   year: 2020
   doi: "10.1002/sim.8443"
+  pmid: "31816119"
 
 - title: Community Socioeconomic Deprivation and Nonalcoholic Fatty Liver Disease Severity
   author:
@@ -1651,6 +1727,7 @@
   pages: "364-370"
   year: 2019
   doi: "10.1097/MPG.0000000000002527"
+  pmid: "31651666"
 
 - title: "Pediatric Psychiatric Emergency Department Utilization and Fine Particulate Matter: A Case-Crossover Study"
   author:
@@ -1665,6 +1742,7 @@
   pages: "097006"
   year: 2019
   doi: "10.1289/EHP4815"
+  pmid: "31553231"
 
 - title: Neighborhood Poverty and Pediatric Intensive Care Use
   author:
@@ -1680,6 +1758,7 @@
   pages: "e20190748"
   year: 2019
   doi: "10.1542/peds.2019-0748"
+  pmid: "31676680"
 
 - title: "Assessing Exposure to Outdoor Air Pollution for Epidemiological Studies: Model-based and Personal Sampling Strategies"
   author:
@@ -1693,6 +1772,7 @@
   pages: "2002-2006"
   year: 2019
   doi: "10.1016/j.jaci.2019.04.019"
+  pmid: "31063735"
 
 - title: Validation of the British Thoracic Society Severity Criteria for Pediatric Community-Acquired Pneumonia
   author:
@@ -1710,6 +1790,7 @@
   pages: "894-899"
   year: 2019
   doi: "10.1097/INF.0000000000002380"
+  pmid: "31232897"
 
 - title: Using high-resolution residential greenspace measures in an urban environment to assess risks of allergy outcomes in a cohort of children
   author:
@@ -1732,6 +1813,7 @@
   pages: "760-767"
   year: 2019
   doi: "10.1016/j.scitotenv.2019.03.009"
+  pmid: "30865906"
 
 - title: "Material Community Deprivation and Hospital Utilization During the First Year of Life: An Urban Population-Based Cohort Study"
   author:
@@ -1747,6 +1829,7 @@
   pages: "37-43"
   year: 2019
   doi: "10.1016/j.annepidem.2018.11.008"
+  pmid: "30563729"
 
 - title: Residential Greenspace Association with Childhood Behavioral Outcomes
   author:
@@ -1763,6 +1846,7 @@
   pages: "233-240"
   year: 2019
   doi: "10.1016/j.jpeds.2018.10.061"
+  pmid: "30545565"
 
 - title: "DeGAUSS: Decentralized Geomarker Assessment for Multi-Site Studies"
   author:
@@ -1790,6 +1874,7 @@
   pages: "1-8"
   year: 2019
   doi: "10.1109/JTEHM.2018.2878534"
+  pmid: "30800534"
 
 - title: Emergency Medical Services Utilization is Associated with Community Deprivation in Children
   author:
@@ -1806,6 +1891,7 @@
   pages: "225-232"
   year: 2018
   doi: "10.1080/10903127.2018.1501124"
+  pmid: "30118621"
 
 - title: Predicting Daily Urban Fine Particulate Matter Concentrations Using Random Forest
   author:
@@ -1820,6 +1906,7 @@
   pages: "4173-4179"
   year: 2018
   doi: "10.1021/acs.est.7b05381"
+  pmid: "29537833"
 
 - title: "Pervasive Income-Based Disparities In Inpatient Bed-Day Rates Across Conditions And Subspecialties"
   author:
@@ -1835,6 +1922,7 @@
   pages: "551-559"
   year: 2018
   doi: "10.1377/hlthaff.2017.1280"
+  pmid: "29608357"
 
 - title: Validation of the Pediatric Infectious Diseases Society-Infectious Diseases Society of America Severity Criteria in Children With Community-Acquired Pneumonia
   author:
@@ -1852,6 +1940,7 @@
   pages: "112-119"
   year: 2018
   doi: "10.1093/cid/ciy031"
+  pmid: "29346512"
 
 - title: "Early Detection of Rapid Cystic Fibrosis Disease Progression Tailored to Point of Care: A Proof-of-Principle Study"
   author:
@@ -1867,6 +1956,7 @@
   pages: "204-207"
   year: 2017
   doi: "10.1109/HIC.2017.8227620"
+  pmid: "29594261"
 
 - title: A comparison of resampling and recursive partitioning methods in random forest for estimating the asymptotic variance using the infinitesimal jackknife
   author:
@@ -1896,6 +1986,7 @@
   pages: "309-314"
   year: 2017
   doi: "10.1093/jamia/ocx128"
+  pmid: "29126118"
 
 - title: Phenotypes of Rapid Cystic Fibrosis Lung Disease Progression during Adolescence and Young Adulthood
   author:
@@ -1913,6 +2004,7 @@
   pages: "471-478"
   year: 2017
   doi: "10.1164/rccm.201612-2574OC"
+  pmid: "28410569"
 
 - title: Reliability of Examination Findings in Suspected Community-Acquired Pneumonia
   author:
@@ -1931,6 +2023,7 @@
   pages: "e20170310"
   year: 2017
   doi: "10.1542/peds.2017-0310"
+  pmid: "28835381"
 
 - title: "Combined Sewer Overflow Events and Childhood Emergency Department Visits: A Case-Crossover Study"
   author:
@@ -1944,6 +2037,7 @@
   pages: "1180-1187"
   year: 2017
   doi: "10.1016/j.scitotenv.2017.07.104"
+  pmid: "28732397"
 
 - title: Childhood exposure to libby amphibole asbestos and respiratory symptoms in young adulthood
   author:
@@ -1964,6 +2058,7 @@
   pages: "470-479"
   year: 2017
   doi: "10.1016/j.envres.2017.07.013"
+  pmid: "28697481"
 
 - title: Association of air pollution with mammographic breast density in the Breast Cancer Surveillance Consortium
   author:
@@ -1981,6 +2076,7 @@
   pages: "1-10"
   year: 2017
   doi: "10.1186/s13058-017-0828-3"
+  pmid: "28381271"
 
 - title: "Exposure assessment models for elemental components of particulate matter in an urban environment: A comparison of regression and random forest approaches"
   author:
@@ -1995,6 +2091,7 @@
   pages: "1-11"
   year: 2017
   doi: "10.1016/j.atmosenv.2016.11.066"
+  pmid: "28959135"
 
 - title: Air pollution, epigenetics, and asthma
   author:
@@ -2011,6 +2108,7 @@
   pages: "51"
   year: 2016
   doi: "10.1186/s13223-016-0159-4"
+  pmid: "27777592"
 
 - title: Parental Snoring and Environmental Pollutants, but Not Aeroallergen Sensitization, Are Associated with Childhood Snoring in a Birth Cohort
   author:
@@ -2029,6 +2127,7 @@
   pages: "31-38"
   year: 2016
   doi: "10.1089/ped.2016.0681"
+  pmid: "28465864"
 
 - title: Residential mobility impacts exposure assessment and community socioeconomic characteristics in longitudinal epidemiology studies
   author:
@@ -2042,6 +2141,7 @@
   pages: "428-34"
   year: 2016
   doi: "10.1038/jes.2016.10"
+  pmid: "26956935"
 
 - title: Indoor air quality in green-renovated vs. non-green low-income homes of children living in a temperate region of US (Ohio)
   author:
@@ -2063,6 +2163,7 @@
   pages: "178-185"
   year: 2016
   doi: "10.1016/j.scitotenv.2016.02.136"
+  pmid: "26950631"
 
 - title: Analysis of personal and home characteristics associated with the elemental composition of PM2.5 in indoor, outdoor, and personal air in the RIOPA study
   author:
@@ -2095,6 +2196,7 @@
   pages: "421-427"
   year: 2015
   doi: "10.1164/rccm.201407-1314OC"
+  pmid: "26106807"
 
 - title: A field application of a personal sensor for ultrafine particle exposure in children
   author:
@@ -2110,6 +2212,7 @@
   pages: "366-373"
   year: 2015
   doi: "10.1016/j.scitotenv.2014.11.061"
+  pmid: "25497676"
 
 - title: Does the elemental composition of indoor and outdoor PM2.5 accurately represent the elemental composition of personal PM2.5?
   author:
@@ -2137,6 +2240,7 @@
   pages: "e47775"
   year: 2012
   doi: "10.1371/journal.pone.0047775"
+  pmid: "23112846"
 
 - title: "Probenecid: novel use as a non-injurious positive inotrope acting via cardiac TRPV2 stimulation"
   author:
@@ -2163,6 +2267,7 @@
   pages: "134-144"
   year: 2012
   doi: "10.1016/j.yjmcc.2012.04.011"
+  pmid: "22561103"
 
 - title: Coordinated post-transcriptional regulation of HSP70. 3 gene expression by microRNA and alternative polyadenylation
   author:
@@ -2182,3 +2287,4 @@
   pages: "29828-29837"
   year: 2011
   doi: "10.1074/jbc.M111.221796"
+  pmid: "21757701"
