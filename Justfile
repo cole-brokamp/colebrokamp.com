@@ -5,7 +5,7 @@ render target="all":
     cargo run --quiet -- {{ quote(target) }}
 
 # render everything, serve the site locally, and open the browser
-preview: build
+preview: render
     (sleep 1 && open http://localhost:8000) & python3 -m http.server --directory _site 8000
 
 # snapshot with a git commit
