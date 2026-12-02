@@ -39,7 +39,7 @@ jobs:
         run: cargo install just --locked
 
       - name: build site
-        run: just build
+        run: just render
 
       - name: write preview instructions
         run: |
