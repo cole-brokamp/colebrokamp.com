@@ -1,8 +1,5 @@
 set shell := ["bash", "-eu", "-o", "pipefail", "-c"]
 
-# render the website, writing, CV, and RIS
-build: render
-
 # render one target: all, site, writing, ris, or cv
 render target="all":
     cargo run --quiet -- {{ quote(target) }}
