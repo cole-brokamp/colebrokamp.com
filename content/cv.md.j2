@@ -108,9 +108,13 @@ B.S., Biomedical Engineering, 2010
 
 ### Peer reviewed articles
 
+::: {custom-style="CV Publication"}
+
 {% for publication in cv_publications %}
-1. {{ publication.authors }}. {{ publication.title }}. *{{ publication.journal }}*{% if publication.citation %}. {{ publication.citation }}{% endif %}. {{ publication.year }}.
+{{ publication.authors }}. {{ publication.title }}. *{{ publication.journal }}*{% if publication.citation %}. {{ publication.citation }}{% endif %}. {{ publication.year }}.
 {% endfor %}
+
+:::
 
 ### Quality Review of Publications
 
